@@ -1,0 +1,1 @@
+web: gunicorn tecnar_web.wsgi:application
